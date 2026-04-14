@@ -6,11 +6,13 @@ import { MdAccessTimeFilled, MdOutlineMiscellaneousServices } from "react-icons/
 import { AiFillPicture } from "react-icons/ai";
 import { FaCamera } from "react-icons/fa";
 import RPLogo from './assets/RP_logo.png';
-import SupplyLogo from './assets/LFXSupply.png';
 import DriveLogo from './assets/TheDRIVE.png';
 import GroupLogo from './assets/LFX_DB_Logo.png';
 import { GiHighGrass } from "react-icons/gi";
 import { MdFormatListBulleted } from "react-icons/md";
+import { IoIosCheckmarkCircle } from "react-icons/io";
+import { CgMonday } from "react-icons/cg";
+
 
 
 
@@ -45,6 +47,10 @@ function Home() {
           <FaUserTie /><span>Rise</span>
         </ExternalLink>
 
+        <ExternalLink url="https://app.approvalmax.com/requests/myDecisionRequired">
+          <IoIosCheckmarkCircle /><span>ApprovalMax</span>
+        </ExternalLink>
+
         <ExternalLink url="https://landscapefx-my.sharepoint.com/:x:/p/cbolton/EWlnAYRr4IFOuh_I1Lgmrc8B-a2ikYAThTZwy8cdvDRzdA?e=bS4VN0">
           <FaFileInvoiceDollar /><span>Expense Report</span>
         </ExternalLink>
@@ -76,6 +82,10 @@ function Home() {
           <AiFillPicture /><span>Logos</span>
         </ExternalLink>
 
+        <ExternalLink url="https://landscapefx.sharepoint.com/sites/TheDriveStudio/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTheDriveStudio%2FShared%20Documents%2FGeneral%2FNEW%5FLFX%20Group%2FLFX%20Group%20Marketing%20Assets&p=true&ga=1">
+          <AiFillPicture /><span>Marketing Assets</span>
+        </ExternalLink>
+
         <ExternalLink url="https://www.lfxsupplycentre.com/web/login#cids=6&action=menu">
           <FaThLarge /><span>Odoo</span>
         </ExternalLink>
@@ -89,6 +99,10 @@ function Home() {
 
         <ExternalLink url="https://app.yetisoftware.com/dispatch">
           <FaRegSnowflake /><span>Yeti</span>
+        </ExternalLink>
+
+        <ExternalLink url="https://landscape-effects-group.monday.com/">
+          <CgMonday /><span>Monday</span>
         </ExternalLink>
 
         <ExternalLink url="https://cloud.samsara.com/o/5002598/fleet/list?selectedSortKey=alphaAsc">
@@ -107,7 +121,7 @@ function Home() {
       </div>
 
       <h1 className="companies-title">LFX Group Of Companies</h1>
-      <div className="links">
+      <div className="links companies">
         <ExternalLink url="https://www.landscapefx.com/">
           <div className="logo-box">
             <img src={GroupLogo} alt="Group Logo" className="card-img" />

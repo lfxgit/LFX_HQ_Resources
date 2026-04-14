@@ -37,10 +37,24 @@ h1 {
 /* Grid Layout */
 .links {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-template-columns: repeat(6, 1fr);
   gap: 30px;
-  max-width: 1000px;
+  max-width: 1200px;
   margin: 0 auto;
+  justify-content: center;
+}
+
+/* Make it responsive */
+@media (max-width: 1200px) {
+  .links {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .links {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 .links + .links {
@@ -80,6 +94,13 @@ h1 {
 
 .link-card:hover svg {
   color: #ff4d26;
+}
+
+.links.companies {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
 }
 
 /* Logo container so every logo sits in the same box */
