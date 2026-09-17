@@ -82,7 +82,7 @@ function Home() {
           <AiFillPicture /><span>Logos</span>
         </ExternalLink>
 
-        <ExternalLink url="https://landscapefx.sharepoint.com/sites/TheDriveStudio/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTheDriveStudio%2FShared%20Documents%2FGeneral%2FNEW%5FLFX%20Group%2FLFX%20Group%20Marketing%20Assets&p=true&ga=1">
+        <ExternalLink url="https://landscapefx.sharepoint.com/sites/TheDriveStudio/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTheDriveStudio%2FShared%20Documents%2FGeneral%2FThe%20LFX%20Group%2FLFX%20Group%20Marketing%20Assets&viewid=5de9d73d%2Dc0bb%2D4076%2D9022%2Dbfa637d88c5a&p=true&ga=1">
           <AiFillPicture /><span>Marketing Assets</span>
         </ExternalLink>
 
