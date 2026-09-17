@@ -1,5 +1,5 @@
 import './App.css'
-import { FaUserTie, FaFileInvoiceDollar, FaThLarge, FaHeadset } from 'react-icons/fa'
+import { FaUserTie, FaFileInvoiceDollar, FaThLarge, FaHeadset, FaHome } from 'react-icons/fa'
 import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import { FaCameraRetro, FaPaintBrush, FaAddressCard, FaRegSnowflake, FaCar } from 'react-icons/fa';
 import { MdAccessTimeFilled, MdOutlineMiscellaneousServices } from "react-icons/md";
@@ -65,7 +65,7 @@ function Home() {
       </div>
 
       {/* ---------- ROW 2 ---------- */}
-      <div className="links">
+      <div className="links seven">
         <ExternalLink url="https://forms.office.com/pages/responsepage.aspx?id=nFV4rvechk2pmiSX97OmhV21RcM1tnxJgEkvZOrjMGpURU41V0NOSVVDVVFSUVY0NTgxNDVNMzNQMi4u&route=shorturl">
           <FaPaintBrush /><span>Creative Request</span>
         </ExternalLink>
@@ -76,6 +76,10 @@ function Home() {
 
         <ExternalLink url="https://forms.office.com/pages/responsepage.aspx?id=nFV4rvechk2pmiSX97OmhV21RcM1tnxJgEkvZOrjMGpUNkY1TEpCR0I5RUcxVzI0QVVUMzMyREtXWC4u&route=shorturl">
           <FaAddressCard /><span>Business Card Request</span>
+        </ExternalLink>
+
+        <ExternalLink url="https://home.thelfxgroup.com/login?next=/">
+          <FaHome /><span>LFX Home</span>
         </ExternalLink>
 
         <ExternalLink url="https://landscapefx.sharepoint.com/:f:/s/TheDriveStudio/EjmjYshY-NNHl5sY6XaehMQB8LGZVGrmmd8sKpZFjMwOwQ?e=IWCDI6">

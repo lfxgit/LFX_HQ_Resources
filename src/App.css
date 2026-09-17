@@ -44,15 +44,22 @@ h1 {
   justify-content: center;
 }
 
+/* Row with one extra card: 7 across on desktop */
+.links.seven {
+  grid-template-columns: repeat(7, 1fr);
+}
+
 /* Make it responsive */
 @media (max-width: 1200px) {
-  .links {
+  .links,
+  .links.seven {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
 @media (max-width: 800px) {
-  .links {
+  .links,
+  .links.seven {
     grid-template-columns: repeat(2, 1fr);
   }
 }
