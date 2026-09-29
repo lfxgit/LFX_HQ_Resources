@@ -37,29 +37,22 @@ h1 {
 /* Grid Layout */
 .links {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 30px;
   max-width: 1200px;
   margin: 0 auto;
   justify-content: center;
 }
 
-/* Row with one extra card: 7 across on desktop */
-.links.seven {
-  grid-template-columns: repeat(7, 1fr);
-}
-
 /* Make it responsive */
 @media (max-width: 1200px) {
-  .links,
-  .links.seven {
+  .links {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
 @media (max-width: 800px) {
-  .links,
-  .links.seven {
+  .links {
     grid-template-columns: repeat(2, 1fr);
   }
 }

@@ -8,7 +8,7 @@ import { FaCamera } from "react-icons/fa";
 import RPLogo from './assets/RP_logo.png';
 import DriveLogo from './assets/TheDRIVE.png';
 import GroupLogo from './assets/LFX_DB_Logo.png';
-import { GiHighGrass } from "react-icons/gi";
+import { GiHighGrass, GiSeedling } from "react-icons/gi";
 import { MdFormatListBulleted } from "react-icons/md";
 import { IoIosCheckmarkCircle } from "react-icons/io";
 import { CgMonday } from "react-icons/cg";
@@ -42,9 +42,13 @@ function Home() {
         <ExternalLink url="https://time.landscapefx.com/">
           <MdAccessTimeFilled /><span>Punch In/Out</span>
         </ExternalLink>
-        
+
         <ExternalLink url="https://platform.risepeople.com/app/#/auth/">
           <FaUserTie /><span>Rise</span>
+        </ExternalLink>
+
+        <ExternalLink url="https://home.thelfxgroup.com/login?next=/">
+          <FaHome /><span>LFX Home</span>
         </ExternalLink>
 
         <ExternalLink url="https://app.approvalmax.com/requests/myDecisionRequired">
@@ -54,7 +58,10 @@ function Home() {
         <ExternalLink url="https://landscapefx-my.sharepoint.com/:x:/p/cbolton/EWlnAYRr4IFOuh_I1Lgmrc8B-a2ikYAThTZwy8cdvDRzdA?e=bS4VN0">
           <FaFileInvoiceDollar /><span>Expense Report</span>
         </ExternalLink>
+      </div>
 
+      {/* ---------- ROW 2 ---------- */}
+      <div className="links">
         <ExternalLink url="https://forms.office.com/pages/responsepage.aspx?id=nFV4rvechk2pmiSX97OmhYQKJxD9jK5PhW9EGz09kONUNk1TN0pCVlZPNENNRTAzSUw5SzVQQk9ERS4u&route=shorturl">
           <MdFormatListBulleted /><span>Purchase Approval Form</span>
         </ExternalLink>
@@ -62,10 +69,7 @@ function Home() {
         <a href="mailto:help@landscapefx.com" className="link-card">
           <FaHeadset /><span>IT Help Desk</span>
         </a>
-      </div>
 
-      {/* ---------- ROW 2 ---------- */}
-      <div className="links seven">
         <ExternalLink url="https://forms.office.com/pages/responsepage.aspx?id=nFV4rvechk2pmiSX97OmhV21RcM1tnxJgEkvZOrjMGpURU41V0NOSVVDVVFSUVY0NTgxNDVNMzNQMi4u&route=shorturl">
           <FaPaintBrush /><span>Creative Request</span>
         </ExternalLink>
@@ -77,11 +81,10 @@ function Home() {
         <ExternalLink url="https://forms.office.com/pages/responsepage.aspx?id=nFV4rvechk2pmiSX97OmhV21RcM1tnxJgEkvZOrjMGpUNkY1TEpCR0I5RUcxVzI0QVVUMzMyREtXWC4u&route=shorturl">
           <FaAddressCard /><span>Business Card Request</span>
         </ExternalLink>
+      </div>
 
-        <ExternalLink url="https://home.thelfxgroup.com/login?next=/">
-          <FaHome /><span>LFX Home</span>
-        </ExternalLink>
-
+      {/* ---------- ROW 3 ---------- */}
+      <div className="links">
         <ExternalLink url="https://landscapefx.sharepoint.com/:f:/s/TheDriveStudio/EjmjYshY-NNHl5sY6XaehMQB8LGZVGrmmd8sKpZFjMwOwQ?e=IWCDI6">
           <AiFillPicture /><span>Logos</span>
         </ExternalLink>
@@ -93,10 +96,7 @@ function Home() {
         <ExternalLink url="https://www.lfxsupplycentre.com/web/login#cids=6&action=menu">
           <FaThLarge /><span>Odoo</span>
         </ExternalLink>
-      </div>
 
-      {/* ---------- ROW 3 ---------- */}
-      <div className="links">
         <ExternalLink url="https://app.companycam.com/users/sign_in">
           <FaCamera /><span>CompanyCam</span>
         </ExternalLink>
@@ -104,7 +104,10 @@ function Home() {
         <ExternalLink url="https://app.yetisoftware.com/dispatch">
           <FaRegSnowflake /><span>Yeti</span>
         </ExternalLink>
+      </div>
 
+      {/* ---------- ROW 4 ---------- */}
+      <div className="links">
         <ExternalLink url="https://landscape-effects-group.monday.com/">
           <CgMonday /><span>Monday</span>
         </ExternalLink>
@@ -121,7 +124,9 @@ function Home() {
           <GiHighGrass /><span>Pesticides Application</span>
         </ExternalLink>
 
-        
+        <ExternalLink url="https://form.jotform.com/262714750196057">
+          <GiSeedling /><span>Seeding Material Pull</span>
+        </ExternalLink>
       </div>
 
       <h1 className="companies-title">LFX Group Of Companies</h1>
