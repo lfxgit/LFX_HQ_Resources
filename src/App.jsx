@@ -85,7 +85,7 @@ function Home() {
 
       {/* ---------- ROW 3 ---------- */}
       <div className="links">
-        <ExternalLink url="https://landscapefx.sharepoint.com/:f:/s/TheDriveStudio/IgDv6tEUSD18QIiyD58-7Z3AATE07OSuXeuy-lx-9FAYWZw?e=eEfVWH">
+        <ExternalLink url="https://landscapefx.sharepoint.com/sites/TheDriveStudio/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FTheDriveStudio%2FShared%20Documents%2FGeneral%2FLOGOS&viewid=5de9d73d%2Dc0bb%2D4076%2D9022%2Dbfa637d88c5a&ga=1">
           <AiFillPicture /><span>Logos</span>
         </ExternalLink>
 
